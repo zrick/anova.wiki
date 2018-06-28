@@ -8,6 +8,3 @@ Compilation through running ./compile.sh
 (compiler and flags might have to be adjusted depending on the system)
 
 Source code is contained in src/
-
-# Cedrick Ansorge, June 28, 2018
-# cedrick@posteo.de

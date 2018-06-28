@@ -1,5 +1,4 @@
-# Cedrick Ansorge, June 28, 2018
-# cedrick@posteo.de
+# ANOVA TOOL SUITE 
 
 FORTRAN 90 code for the Analysis of Variance Decomposition of 4D data stored in a netCDF file.
 Equations according to which the variance is decomposed	are contained in
@@ -10,5 +9,5 @@ Compilation through running ./compile.sh
 
 Source code is contained in src/
 
-
-
+# Cedrick Ansorge, June 28, 2018
+# cedrick@posteo.de

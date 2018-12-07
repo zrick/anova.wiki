@@ -4,7 +4,7 @@ FORTRAN 90 code for the Analysis of Variance Decomposition of 4D data stored in 
 Equations according to which the variance is decomposed	are contained in
 doc/anova_reference.pdf
 
-Compilation through running ./compile.sh
+Compilation through running ./compile_<PLATFORM>.sh
 (compiler and flags might have to be adjusted depending on the system)
 
 Source code is contained in src/
